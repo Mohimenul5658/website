@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorful Presentation</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            scroll-behavior: smooth;
+        }
+        section{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+        section h1{
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        section p{
+            font-size: 1.2rem;
+            max-width: 700px;
+        }
+        #slide1{
+            background: linear-gradient(135deg,#ff7e5f,#feb47b);
+        }
+        #slide2{
+            background: linear-gradient(135deg,#6a11cb,#2575fc);
+        }
+        #slide3{
+            background: linear-gradient(135deg,#11998e,#38ef7d);
+        }
+        #slide4{
+            background: linear-gradient(135deg,#f7971e,#ffd200);
+            color: #333;
+        }
+        nav{
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(0,0,0,0.5);
+            padding: 10px 20px;
+            border-radius: 30px;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+        nav a:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#slide1">Intro</a>
+        <a href="#slide2">Topic 1</a>
+        <a href="#slide3">Topic 2</a>
+        <a href="#slide4">Conclusion</a>
+    </nav>
+
+    <section id="slide1">
+         <h1>Welcome to My Presentation</h1>
+         <p>This is an example of a colorful single-page presentation built with HTML and CSS only.</p>
+    </section>
+
+    <section id="slide2">
+         <h1>Topic 1: Web Design</h1>
+         <p>Web design focus on the look and feel of a website.It involves layout,color,typography nad overall visual aesthetics.</p>
+    </section>
+
+    <section id="slide3">
+         <h1>Topic 2: Web Development</h1>
+         <p>Web Development involves coding and programming that enables website fuctionality.It covers both frontend and backend development.</p>
+    </section>
+
+    <section id="slide4">
+        <h1>Thank You!</h1>
+        <p>This concludes the presentation. Questions are welcome.</p>
+    </section>
+</body>
+</html>

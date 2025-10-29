@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Mohimenul Islam</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    background: #f1f2f6;
+    color: #2f3542;
+    padding: 30px;
+}
+.container{
+    max-width: 800px;
+    margin: auto;
+    display: grid;
+    gap: 30px;
+}
+.card{
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+.card-intro h1{
+    font-size: 32px;
+    color: #2d3436;
+}
+.card h2{
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #0984e3;
+}
+.card p{
+    margin: 10px 0;
+}
+.card a{
+    color: #0984e3;
+    text-decoration: none;
+}
+.card a:hover{
+    text-decoration: underline;
+}
+.card-intro .tagline{
+    color: #636e72;
+    font-style:italic;
+    margin-bottom: 10px;
+}
+.skill-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(120px,1fr));
+    gap: 10px;
+    list-style: none;
+    padding-left: 0;
+}
+.skill-list li{
+    background: #dfe6e9;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+}
+.job h3{
+    margin-bottom: 5px;
+}
+.job span{
+    font-size: 13px;
+    color: #888;
+    display: block;
+    margin-bottom: 8px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card-intro">
+            <h1>Mohimenul Islam</h1>
+            <p class="tagline">Full-Stack Web Developer</p>
+            <p>I build mordern,fast and responsive websites using HTML,CSS,JavaScript and mordern frameworks.</p>
+        </div>
+        <div class="card">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                 <li>HTML5</li>
+                 <li>CSS/Tailwind</li>
+                 <li>JavaScript/React</li>
+                 <li>Node.js/Express</li>
+                 <li>MongoDB</li>
+                 <li>Git and GitHub</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>Experience</h2>
+            <div class="job">
+                <h3>Web Developer Intern</h3>
+                <span>XYZ Company | Jan 2025-Apr 2025</span>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore, ab.</p>
+            </div>
+            <div class="job">
+                <h3>Freelance Developer</h3>
+                <span>Remote | 2024 - Present</span>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab, obcaecati.</p>
+            </div>
+        </div>
+        <div class="card">
+            <h2>Contact</h2>
+            <p><strong>Email:</strong> mohimenul@example.com</p>
+            <p><strong>Phone:</strong> +8801XXXXXXXXX</p>
+            <p><strong>GitHub:</strong> <a href="#">github.com/mohimenul</a></p>
+            <p><strong>Portfolio:</strong> <a href="#">mohimenulislam.dev</a></p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3 column layout</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f0f2f5;
+        color: #333;
+        line-height: 1.6;
+    }
+    header{
+        background: #4a90e2;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+    .box{
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    footer{
+        background: #4a90e2;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+    }
+
+</style>
+<body>
+    <header>
+        <h1>My 3 Column Layout</h1>
+    </header>
+
+    <div class="container">
+        <div class="box">
+            <h2>Left Column</h2>
+            <p>This is the left sidebar.You can put menus,navigation, or extra info here.</p>
+        </div>
+        <div class="box">
+            <h2>Main Content</h2>
+            <p>This is the main content area.It's wider than sidebars and usually holds the core infrormation of the page.</p>
+        </div>
+        <div class="box">
+            <h2>Right Column</h2>
+            <p>This is the right sidebar.You can add ads,links,or related content here.</p>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2025 My Website | All Right Reserved</p>
+    </footer>
+</body>
+</html>

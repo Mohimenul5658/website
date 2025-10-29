@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>presentation</title>
+    <style>
+        :root{
+            --bg1:#0e0f2a;
+            --bg2:#13164a;
+            --pane1: rgba(255,255,255,0.08);
+            --text:#f6f7fb;
+            --muted:#cbd3ff;
+            --brand1:#ff7eb3;
+            --brand2:#ff758c;
+            --brand3:#7af0ff;
+            --brand4:#7cffb2;
+            --shadow:0 24px 60px rgba(0,0,0,0.35);
+        }
+        *{
+            margin:0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            height: 100%;
+        }
+        body{
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color: var(--text);
+            background: radial-gradient(1000px 700px at 15% -10%,#222b70 0%,transparent 60%),
+            radial-gradient(900px 600px at 110% 10%,#3b1865 0%,transparent 60%),
+            linear-gradient(160deg,var(--bg1),var(--bg2));
+
+        }
+        .slide{
+            min-height: 100vh;
+            padding: clamp(20px,5vw,48px);
+            display: flex;
+            flex-direction: column;
+            gap: clamp(16px,3vw,28px);
+            position: relative;
+            overflow: hidden;
+        }
+        .blob{
+            position: absolute;
+            filter: blur(40px);
+            opacity: .55;
+            pointer-events: none;
+            border-radius: 50%;
+        }
+        .b1{
+            width: 360px;
+            height: 360px;
+            background: radial-gradient(circle at 30% 30%,var(--brand1),transparent 70%);
+            top: -80px;
+            left: -80px;
+        }
+        .b2{
+            width: 420px;
+            height: 420px;
+            background: radial-gradient(circle at 70% 40%,var(--brand3),transparent 70%);
+            top: 10px;
+            right: -140px;
+        }
+        .b3{
+            width: 380px;
+            height: 380px;
+            background: radial-gradient(circle at 50% 50%,var(--brand4),transparent 70%);
+            left: 10px;
+            bottom: 140px;
+        }
+        .slide-header{
+            text-align: center;
+            margin-top: clamp(10px,4vh,20px);
+        }
+        .badge{
+            display: inline-block;
+            background: linear-gradient(135deg,var(--brand3), var(--brand4));
+            color: #08131a;
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 12px;
+            letter-spacing: 0.8em;
+            text-transform: uppercase;
+            border: 1px solid rgba(255,255,255,0.35);
+        }
+        .slide-header h1{
+            margin: 10px auto 8px;
+            font-size: clamp(28px,5vw,48px);
+            line-height: 1.12;
+            max-width: 980px;
+            text-shadow: 0 6px 22px rgba(0,0,0,0.35);
+            color: var(--brand3);
+        }
+        .subtitle{
+            color: var(--muted);
+            font-size: clamp(14px,2.2vw,18px);
+            max-width: 820px;
+            margin: 0 auto;
+        }
+        .grid{
+            display:grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(16px,3vw,28px);
+            margin: 0 auto;
+        }
+        .card{
+            background: rgba(255,255,255,0.06);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 16px;
+            padding: clamp(18px,3vw,28px);
+            box-shadow: var(--shadow);
+        }
+        .card h2{
+            margin: 0 0 12px;
+            font-size: clamp(18px,2.6vw,24px);
+            background: linear-gradient(90deg,var(--brand1),var(--brand2));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .lead{
+            color: #eaf4ff;
+            font-size: clamp(14px,2.2vw,16px);
+            margin-bottom: 12px;
+        }
+        .bullets{
+            margin: 8px 0 0 18px;
+            padding-left: 8px;
+        }
+        .bullets li{
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+        .chips{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 10px 0 14px;
+        }
+        .chip{
+            background: linear-gradient(135deg,var(--brand3),var(--brand4)) ;
+            color: #08131a;
+            border: 1px solid rgba(255,255,255,0.35);
+            padding: 7px 12px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 13px;
+        }
+        .cta{
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 6px;
+        }
+        .btn{
+            display: inline-block;
+            padding: 10px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            color: #08131a;
+            background: linear-gradient(135deg, var(--brand1),var(--brand2));
+            border: 1px solid rgba(255,255,255,0.35);
+
+        }
+        .btn:hover{
+
+            filter: brightness(1.08);
+        }
+        .btn-outline{
+             color: var(--text);
+             background: transparent;
+            border: 1px solid rgba(255,255,255,0.35);
+            text-decoration: none;
+            padding: 11px 7px;
+            border-radius: 999px;
+        }
+        .slide-footer{
+            width: min(1100px,100%);
+            margin: 4px auto 0;
+            display: grid;
+            grid-template-columns: 1fr 220px;
+            gap: 16px;
+            align-items: center;
+        }
+        .meta{
+            color: #cdd8ff;
+            font-size: 13px;
+            opacity: .9;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .progress{
+            width: 100%;
+            height: 8px;
+            border-radius: 999px;
+            background: rgba(255,255,255,0.08);
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+        .progress>span{
+            display: block;
+            background: linear-gradient(90deg,var(--brand3),var(--brand4));
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="blob b3"></div>
+        
+        <header class="slide-header">
+            <div class="badge">Keynote</div>
+            <h1>Designing Better Web Experiences</h1>
+            <p class="subtitle">A colorful,clean single-slide template built with pure HTML & CSS.</p>
+        </header>
+
+        <section class="grid">
+            <div class="card">
+                <h2>Agenda</h2>
+                <ul class="bullets">
+                    <li>Pain Points</li>
+                    <li>Design Principles</li>
+                    <li>UI Components</li>
+                    <li>Roadmap & Impact</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h2>Highlights</h2>
+                <p class="lead">Faster loads,clearer navigation and delightful interactions.</p>
+                 <div class="chips">
+                    <span class="chip">Accessibility</span>
+                    <span class="chip">Performance</span>
+                    <span class="chip">Consistency</span>
+                    <span class="chip">DX</span>
+                 </div> 
+                 <div class="cta">
+                    <a href="#" class="btn">Learn More</a>
+                    <a href="#" class="btn-outline">Contact</a>
+                 </div>       
+            </div>
+        
+
+        </section>
+
+        <footer class="slide-footer"> 
+              <div class="meta">
+                <span>Presenter: Your Name</span>
+                <span>.</span>
+                <span>Date: Aug 2025</span>
+              </div>
+              <div class="progress">
+                <span style="width: 100%"></span>
+              </div>
+        </footer>
+    </div>
+</body>
+</html>

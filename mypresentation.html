@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Presentation</title>
+    <style>
+        :root{
+            --bg:#0f1220;
+            --pane1:#14182a;
+            --text:#e9eef6;
+            --muted:#9aa4b2;
+            --brand:#6dd3ff;
+            --brand2:#9b7dff;
+            --accent:#0fd976;
+            --card:#1a1f35;
+            --shadow:0 10px 30px rgba(0,0,0,0.35);
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html , body{
+            height: 100%;
+        }
+        body{
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background: radial-gradient(1000px 600px at 20%-10%,#192040 0%,#0f1220 60%);
+            color: var(--text);
+        }
+        /* top bar */
+        .topbar{
+            position: fixed;
+            top: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(1100px,92vw);
+            background: rgba(20,24,42,.6);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,.08);
+            border-radius: 14px;
+            padding: 10px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: bar(--shadow);
+            z-index: 5;
+        } 
+        .topbar .brand{
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 700;
+        }
+        .topbar .dots{
+            display: flex;
+            gap: 8px;
+        }
+        .topbar .dots a{
+            width: 10px;
+            height: 10px;
+            display: block;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--brand), var(--brand2));
+            opacity: .4;
+            transition: .2s ease;
+            border: 1px solid rgba(255,255,255,.2);
+        }
+        .topbar .dots a:hover{
+            opacity: 1;
+            transform: scale(1.1);
+        }
+        /*slide deck*/
+        .deck{
+            height: 100%;
+        }
+        .slide{
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 100px 24px 60px;
+        }
+        .slide .content{
+            width:min(1000px,92vw);
+            background: var(--pane1);
+            border: 1px solid rgba(255,255,255,.08);
+            border-radius: 18px;
+            padding: 48px;
+            box-shadow: var(--shadow);
+        }
+        .slide h1{
+            font-size: 48px;
+            margin: 0 0 18px;
+        }
+        .slide h2{
+            font-size: 36px;
+            margin: 0 0 12px;
+        }
+        .subtitle{
+            color: var(--muted);
+            margin: 6px 0 10px;
+        }
+        .meta{
+             color: var(--muted);
+             font-size: 14px;
+        }
+
+        .hero .content{
+            background: linear-gradient(180deg, rgba(26,31,53,.8),rgba(20,24,42,.9));
+        }
+        .end .content{
+            text-align: center;
+        }
+        .lead{
+            font-size: 20px;
+            color: #dbe3f3;
+            margin: 8px 0 18px;
+        }
+        .bullet{
+            margin: 14px 0 0 18px;
+            padding-left: 10px;
+        }
+        .bullet .big li{
+            margin: 10px 0;
+            font-size: 18px;
+        }
+        .bullet li{
+            margin: 6px;
+        }
+        .cards{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+            gap: 16px;
+            margin-top: 10px;
+        }
+        .card{
+            background: var(--card);
+            border: 1px solid rgba(255,255,255,.08);
+            border-radius: 14px;
+            padding: 16px;
+        }
+        .card h3{
+            margin: 4px 0 6px;
+            color: var(--brand);
+        }
+        .actions{
+            margin-top: 18px;
+            display: flex;
+            gap: 10px;
+        }
+        .btn,.link{
+            display: inline-block;
+            padding: 10px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .btn{
+            background: linear-gradient(135deg,var(--brand),var(--brand2));
+            color: #08111e;
+        }
+        .btn:hover{
+            filter: brightness(1.1);
+        }
+        .link{
+            color: var(--brand);
+            border: 1px solid rgba(255,255,255,.15);
+        }
+        .link:hover{
+            background: rgba(255,255,255,.06);
+        }
+        .btn .outline{
+            background: transparent;
+            color: var(--text);
+            border: 1px solid rgba(255, 255, 255, .2);
+        }
+        .progress{
+            height: 6px;
+            margin-top: 18px;
+            background: rgba(255,255,255,.06);
+            border-radius: 999px;
+            overflow: hidden;
+        }
+        .progress span{
+            display:block;
+            height: 100%;
+            background: linear-gradient(90deg,var(--brand),var(--accent));
+        }
+        .accent .content{
+            background: linear-gradient(180deg, rgba(26,31,53,.75),rgba(20,24,42,.92));
+            border-color: rgba(255,255,255,.12);
+        }
+
+        /*responsive*/
+        @media(max-width:700px){
+           .slide h1{font-size: 34px;}
+           .slide h2{font-size: 26px;}
+           .slide .content{ padding: 28px;}
+           .lead{font-size: 18px;}
+        }
+        @media print{
+            body{background: #fff;}
+            .topbar{display: none;}
+            .slide{page-break-after: always;
+                   padding: 20mm;
+                }
+            .slide .content{box-shadow: none; 
+                              border: 1px solid #ddd;}    
+        }
+    
+    </style>
+</head>
+<body>
+    <div id="start">
+        <nav class="topbar" aria-label="Presentation Navigation">
+          <a href="#s1" class="brand">My Talk</a>
+          <div class="dots">
+            <a href="#s1" aria-label="slide 1"></a>
+            <a href="#s2" aria-label="slide 2"></a>
+            <a href="#s3" aria-label="slide 3"></a>
+            <a href="#s4" aria-label="slide 4"></a>
+            <a href="#s5" aria-label="slide 5"></a>
+          </div>
+        </nav>
+
+        <main class="deck">
+            <!--slide 1-->
+            <section class="slide hero" id="s1">
+                <div class="content">
+                   <h1>Project Titan</h1>
+                   <p class="subtitle">Clean,modern HTML/CSS-only Presentation</p>
+                   <div class="meta">Presenter:Mohimenul Islam . Date:30.08.2025</div>
+                   <div class="actions">
+                    <a href="#s2" class="btn">Start &rarr;</a>
+                   </div>
+                </div>
+                <div class="progress"><span style="width:20%"></span></div>
+            </section>
+<!--slide 2-->
+            <section class="slide" id="s2">
+                <div class="content">
+                    <h2>Agenda</h2>
+                    <ul class="bullet-big">
+                        <li>Introduction</li>
+                        <li>Problem Statement</li>
+                        <li>Solution & design</li>
+                        <li>Roadmap & Next Step</li>
+                    </ul>
+                    <div class="actions">
+                        <a href="#s1" class="link"> &larr; Back</a>
+                        <a href="#s3" class="btn">Next</a>
+                    </div>
+                </div>
+                <div class="progress"><span style="width: 40%;"></span></div>
+            </section>
+  <!--slide 3-->           
+            <section class="slide accent" id="s3">
+                <div class="content">
+                    <h2>Problem</h2>
+                    <p class="lead">Users struggle to navigate complex dashboards on mobile devices.</p>
+                    <ul class="bullet">
+                        <li>Too many actions on one screen</li>
+                        <li>Inconsistent patterns across pages</li>
+                        <li>Slow loading & poor accessibility</li>
+                    </ul>
+                    <div class="actions">
+                        <a href="#s2" class="link">&larr; Back</a>
+                        <a href="#s4" class="btn">Next</a>
+                    </div>
+                </div>
+                <div class="progress"><span style="width: 60%;"></span></div>
+            </section>
+<!--slide 4-->
+            <section class="slide" id="s4">
+                <div class="content">
+                    <h2>Solution</h2>
+                    <p class="lead">Amobile-first,component-driven redesign.</p>
+                    <div class="cards">
+                        <div class="card">
+                            <h3>Navigation</h3>
+                            <p>Bottom tabs + contextual actions</p>
+                        </div>
+                        <div class="card">
+                            <h3>Performance</h3>
+                            <p>Code splitting,image optimization</p>
+                        </div>
+                        <div class="card">
+                            <h3>Accessibility</h3>
+                            <p>WCAG AA,keyboard-friendly flows</p>
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <a href="#s3" class="link">&larr; Back</a>
+                        <a href="#s5" class="btn">Next</a>
+                    </div>
+                </div>
+                <div class="progress"><span style="width: 80%;"></span></div>
+            </section>
+  <!--slide 5-->          
+            <section class="slide hero end" id="s5">
+               <div class="content">
+                <h2>Next Step</h2>
+                <ol class="bullet">
+                    <li>Finalize component library</li>
+                    <li>Pilot with beta users</li>
+                    <li>Iterate from feedback</li>
+                </ol>
+                <div class="cta">
+                    <p>Questions?</p>
+                    <a href="#s1" class="btn outline">Restart</a>
+                </div>
+               </div>
+               <div class="progress"><span style="width: 100%;"></span></div>
+            </section>
+        </main>
+    </div>
+    
+</body>
+</html>

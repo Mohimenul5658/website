@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flat Presentation</title>
+    <style>
+       *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       }
+       body{
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+       }
+       section{
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 20px;
+        color: #fff;
+       }
+       section h1{
+        font-size: 3rem;
+        margin-bottom: 15px;
+       }
+       section p{
+        font-size: 1.2rem;
+        max-width: 600px;
+       }
+       #slide1{
+        background: linear-gradient(to right,#27465b,#3498db,#27465b);
+       }
+       #slide2{
+        background: linear-gradient(to right,#634123,#e67e22,#634123);
+       }
+       #slide3{
+        background: linear-gradient(to right,#492b54,#9b59b6,#492b54);
+       }
+       #slide4{
+        background: linear-gradient(to right,#13532e,#2ecc71,#13532e);
+       }
+       nav{
+        position: fixed;
+        top: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding:10px 25px;
+        border-radius: 50px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+       }
+       nav a{
+        color:#333;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+        transition: 0.3s;
+       }
+       nav a:hover{
+        color: #3498db;
+       }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#slide1">Intro</a>
+        <a href="#slide2">Topic 1</a>
+        <a href="#slide3">topic 2</a>
+        <a href="#slide4">End</a>
+    </nav>
+
+    <section id="slide1">
+          <h1>📢Welcome</h1>
+          <p>Flat design presentation page made with only HTML and CSS.</p>
+    </section>
+
+    <section id="slide2">
+           <h1>🎨Design</h1>
+           <p>design is about creating beautiful,user-friendly, and visually appealing layouts.</p>
+    </section>
+
+    <section id="slide3">
+           <h1>💻Development</h1>
+           <p>Development adds life to design by coding functionality,interaction, and logic.</p>
+    </section>
+
+    <section id="slide4">
+           <h1>🙏Thank You</h1>
+           <p>This is the end of the Presentation.Hope you enjoyed it!</p>
+    </section>
+    
+</body>
+</html>

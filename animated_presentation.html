@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Presentation</title>
+    <style>
+        *{
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            scroll-behavior: smooth;
+        }
+        section{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+            padding: 20px;
+            color: #fff;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        section h1{
+            font-size: 3rem;
+            margin-bottom: 15px;
+            animation: slideUp 1.2s ease-in-out;
+        }
+        section p{
+            font-size: 1.2rem;
+            max-width: 600px;
+            animation: slideUp 1.6s ease-in-out;
+        }
+
+        #slide1{
+            background: linear-gradient(135deg, #ff6a00, #ee0979);
+        }
+        #slide2{
+            background: linear-gradient(135deg, #11998e, #38ef7d);
+        }
+        #slide3{
+            background: linear-gradient(135deg, #3a1c71, #d76d77, #ffaf7b);
+        }
+        #slide4{
+            background: linear-gradient(135deg,#36d1dc ,#5b86e5);
+        }
+        nav{
+            position: fixed;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(255,255,255,0.8);
+            padding: 10px 25px;
+            border-radius: 50px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+            backdrop-filter: blur(10px);
+            
+        }
+        nav a{
+            color: #333;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover{
+            color: #ff6a00;
+        }
+        @keyframes fadeIn{
+            from{opacity: 0;}
+            to{
+                opacity: 1;
+            }
+        }
+        @keyframes slideUp{
+            from{
+                transform: translateY(40px);
+                opacity: 0;
+            }
+            to{
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#slide1">Intro</a>
+        <a href="#slide2">Topic 1</a>
+        <a href="#slide3">Topic 2</a>
+        <a href="#slide4">End</a>        
+    </nav>
+
+    <section id="slide1">
+        <h1>🚀Welcome</h1>
+        <p>Colorful gradient presentation template with smooth animation.</p>
+    </section>
+
+    <section id="slide2">
+         <h1>🎨Creative Design</h1>
+         <p>Design speaks louder than words.A clean,beautiful layout makes all the difference.</p>
+    </section>
+
+    <section id="slide3">
+         <h1>💻Web Development</h1>
+         <p>Bring your ideas to life with coding,creativity,and performance optimization.</p>
+    </section>
+
+    <section id="slide4">
+         <h1>🙏Thank You</h1>
+         <p>This concludes the presentation.Stay creative and keep learning!</p>
+    </section>
+</body>
+</html>

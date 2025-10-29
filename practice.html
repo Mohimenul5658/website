@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>webpage</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: sans-serif;
+            background: #f1f1f1;
+            color: #2f3542;
+            padding: 30px;
+        }
+        .container{
+            max-width: 800px;
+            margin: auto;
+            display: grid;
+            gap: 30px;
+        }
+        .card{
+            background: #ffffff;
+            padding: 25px 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        .card-intro h1{
+            font-size:32px;
+            color: chocolate;
+        }
+        .card h2{
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: cornflowerblue;
+            
+        }
+        .card p{
+            margin: 15px 0;
+        }
+        .card a{
+            color: #0984e3;
+            text-decoration: none;
+        }
+        .card a:hover{
+            text-decoration: underline;
+        }
+        .card-intro .tagline{
+            color: #0984e3;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        .card-intro .fire{
+            font-size: 19px;
+        }
+        .skill-list{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(120px,1fr));
+            gap: 10px;
+            list-style: none;
+            padding-left: 0;
+        }
+        .skill-list li{
+            background: #9ecaed;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 16px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        .job h3{
+            margin-bottom: 5px;
+        }
+        .job span{
+            font-size: 13px;
+            color: chocolate;
+            display: block;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card-intro">
+         <h1>Mohimenul Islam</h1>
+         <p class="tagline">Front-End Web Developer</p>
+         <p class="fire">I build mordern,fast and responsive website using HTML,CSS,JavaScript and mordern framework.</p>
+        </div>
+        <div class="card">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>HTML5</li>
+                <li>CSS/Tailwind</li>
+                <li>JavaScript/React</li>
+                <li>Node.js/Express</li>
+                <li>MongoDB</li>
+                <li>Git and GitHub</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>Experience</h2>
+            <div class="job">
+                <h3>Web Development Intern</h3>
+                <span>XYZ Company | Jan-2025 to Apr-2025</span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugit quibusdam ipsam vero cupiditate praesentium accusantium possimus labore placeat amet est.</p>
+            </div>
+            <div class="job">
+                <h3>Freelance Developer</h3>
+                <span>Remote | 2024 to present</span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugit quibusdam ipsam vero cupiditate praesentium accusantium possimus labore placeat amet est.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Contact</h2>
+           <p><strong>Email:</strong>xyz@gmail.com</p>
+           <p><strong>Phone:</strong>+8801XXXXXXXXX</p>
+           <p><strong>GitHub:</strong><a href="#">github.com/mohimenul</a></p>
+           <p><strong>Portfolio:</strong><a href="#">mohimenul.dev</a></p>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>landing page</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: sans-serif;
+            background: #ffffff;
+            color: #333;
+            }
+        .container{
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .header{
+            background: #121212;
+            padding: 25px 0;          
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo{
+            font-size: 28px;
+            color: darkgoldenrod;
+        }
+        .logo span{
+            color: aqua;
+        }
+        .nav-menu{
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin-top: 20px;
+        }
+        .nav-menu li a{
+            color: #f0f0f0;
+            text-decoration: none;
+            font-weight: 500;
+
+        }
+        .showcase{
+            padding: 100px 20px;
+            text-align: center;
+            background: linear-gradient(to right,darkgoldenrod,aqua);
+            color: white;
+        }
+        .content h2{
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+        .content p{
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+        .btn{
+            background-color: #f0f0f0;
+            color: aqua;
+            padding: 12px 8px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;           
+        }
+        .offerings{
+            display: flex;
+            justify-content: center;
+            padding: 60px 20px;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .offering{
+         background: linear-gradient(to right,rgb(241, 226, 188), rgb(188, 244, 244));
+         padding: 30px;
+         width: 280px;
+         text-align: center;
+         color: #121212;
+         border-radius: 5px;
+         box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+        .offering h3{
+            font-size: 20px;
+            color: rgb(11, 136, 136);
+            margin-bottom: 20px;
+        }
+        .offering p{
+            font-size: 16px;
+            color: rgb(81, 105, 106);
+        }
+        footer{
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 40px 25px;
+            margin-top: 30px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Visionary<span>Agency</span></h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Get in Touch</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </header>
+
+    <section class="showcase">
+        <div class="content">
+            <h2>Bold Ideas,Creative Execution</h2>
+            <p>We blend strategy,design and technology to craft exceptional digital experiences.</p>
+            <a href="#" class="btn">Explore Projects</a>
+        </div>
+
+    </section>
+
+    <section class="offerings">
+         <div class="offering">
+        <h3>Strategy</h3>
+        <p>From brand goals to launch plans - we think it through with you.</p>
+      </div>
+      <div class="offering">
+        <h3>Technology</h3>
+        <p>Web and mobile development using modern frameworks and standards.</p>
+      </div>
+       <div class="offering">
+        <h3>Creative</h3>
+        <p>Visual design and storytelling that reflects your brand's soul.</p>
+      </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Visionary Agency. All rights reserved.</p>
+    </footer>
+</body>
+</html>
