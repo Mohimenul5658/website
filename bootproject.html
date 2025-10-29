@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fleur+De+Leah&family=Handlee&display=swap" rel="stylesheet">
+   <!--font awesomne-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+   <!--bootstrap5 cdn--> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!--css style sheet-->
+    <link rel="stylesheet" href="style.css">
+  <style>
+html{
+    scroll-behavior: smooth;
+}
+body{
+
+
+}
+/*.hr-dotted{
+  border: none;                            
+  border-top: 3px dotted #000 !important;  
+  width: 100px;                            
+  margin: 1rem auto;                       
+  opacity: 1 !important;
+} */
+.hr-dotted {
+  border-top: 5px dotted black;
+  width: 80px;
+  margin: 20px auto;
+  opacity: 1;
+}
+
+
+
+ 
+.section-title h3{
+      font-weight: bolder;
+      margin-bottom: 0;
+}
+header{
+    background-image: url("https://images.pexels.com/photos/2781814/pexels-photo-2781814.jpeg");
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.fs-1{
+    font-size: 4rem !important;
+    font-family: "Handlee", cursive;
+    font-weight: 400;
+     font-style: normal;
+     background-color: rgba(4, 127, 251, 0.5);
+     padding: 5px;
+     border-radius: 10px;
+     box-shadow: 0 2px 5px rgba(0,0,0,0.1) ;
+}
+.navbar{
+    padding: 1% 10%;
+    background-color: rgba(0,0, 0, 0.3);
+}
+.navbar-icon{
+    color: white;
+}
+.navbar-brand img{
+     width: 60px;
+     height: auto;
+}
+.banner-container{
+    height: 90vh;
+}
+.nav-link{
+    color: white;
+    margin: 10px;
+    border-radius: 5px;
+    transition: .4s;
+}
+.nav-link:hover{
+    background: #2980b8;
+    color: white;
+    transform: scale(1.1);
+}
+
+
+#feature{
+    padding: 5% 10%;
+    background: #e8ded2;
+}
+.features-col{
+    border: 2px solid #ff02c0;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 20px 0;
+    transition: .4s;
+}
+.features-col:hover{
+    transform: scale(1.1);
+    box-shadow: 2px 6px 5px black;
+}
+.icon-style{
+    background: #bb0aac;
+    color: white;
+    padding: 20px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px auto;
+    font-size: 40px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+#about-me{
+    padding: 2% 10%;
+    background: #96A78D;
+}
+#about-me p{
+    margin-bottom: 10px;
+    font-weight: light;
+
+}
+span{
+    font-weight: bolder;
+    color: #bb0aac;
+}
+.achive-description{
+  margin-left: 3rem; 
+}
+
+@media (max-width: 768px) {
+  .achive-description {
+    margin-left: 0 !important;
+    text-align: center !important;
+  }
+}
+
+.skill-description{
+  margin-left: 3rem; 
+}
+
+@media (max-width: 768px) {
+  .skill-description {
+    margin-left: 0 !important;
+    text-align: center !important;
+  }
+}
+
+.star i{
+    gap: 20px;
+}
+
+.row img{
+   height: 230px;
+}
+#tutorial{
+   padding: 4% 10%;
+   background:#3B9797 ;
+}
+.card{
+    border: 2px solid #505ef0;
+    border-radius: 5px;
+    transition: .4s;
+}
+.card:hover{
+    transform: scale(1.1);
+    box-shadow: 2px 6px 5px black;
+}
+#feedback{
+    padding: 5%;
+    background: #696FC7;
+}
+.carousel-item{
+    padding: 7% 15%;
+    font-style: italic;
+    font-weight: 1.2rem;
+}
+#contact-me{
+    padding: 5%;
+    background: #FF9013;
+}
+
+footer{
+    padding: 1% 10%;
+    background: #280A3E;
+    color: white;
+}
+footer a{
+    margin: 0 10px;
+}
+footer a:hover{
+    color: black;
+}
+.foot{
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 768px){
+    .nav-link{
+        background: rgba(0,0,0,0.7);
+    }
+    .fs-1{
+        font-size: 2.5rem !important;
+    }
+}
+
+  </style>
+
+</head>
+<body>
+     <div class="container">
+      <!--navbar start-->
+     <header>
+     <nav class="navbar navbar-expand-md fixed-top">
+     <div class="container-fluid">
+    
+     <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span><i class="fas fa-bars navbar-icon"></i></span>
+     </button>
+     <a class="navbar-brand" href="#">
+        <img class="rounded-circle" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxMOQxU2IdDkXh_4DnrcAsfpR7UCrIozgMkg&s" alt="logo">
+      </a>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+       <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active text-center text-md-end" href="#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-center text-md-end" href="#about-me">About Me</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-center text-md-end" href="#tutorial">Tutorials</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link text-center text-md-end" href="#feedback">Feedback</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-center text-md-end" href="#contact-me">Contact Us</a>
+        </li>
+ 
+        </ul>
+      </div>
+    </div>
+  </nav>
+ <!--navbar end-->
+<!--home start-->
+   <section id="home">
+       <div class="banner-container text-center d-flex align-items-center justify-content-center">
+        <div class="banner-contents">
+            <h1 class="fs-1 fw-bolder text-white mb-5">Learn Something New!!!</h1>
+            <button class="btn btn-lg btn-primary me-3" onclick="location.href='#tutorial'"><i class="fas fa-play ms-1"></i> Tutorial</button>
+            <button class="btn btn-lg btn-danger text-white ms-1" onclick="window.open('//www.youtube.com/@anisul-islam')" class="request-callback"><i class="fa-solid fa-bell" style="color: #ffffff;"></i>Subscribe</button>
+        </div>
+       </div>
+   </section>
+
+     </header>
+     <main>
+        <section id="feature" class="text-center">
+          <div class="row">
+            <div class="col-lg-4 d-lg-flex d-block">
+              <div class="features-col">
+                <i class="fas fa-hand-holding-usd fa-3x icon-style rounded-circle"></i>
+                <h5 class="fw-bold">Free to Use</h5>
+                <p class="small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente, autem! Aliquam dolorem totam impedit illum.</p>
+              </div>
+            </div>
+
+             <div class="col-lg-4 d-lg-flex d-block">
+              <div class="features-col">
+                <i class="fas  fa-graduation-cap fa-3x icon-style rounded-circle"></i>
+                <h5 class="fw-bold">Easy to Learn</h5>
+                <p class="small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente, autem! Aliquam dolorem totam impedit illum.</p>
+              </div>
+            </div>
+
+             <div class="col-lg-4 d-lg-flex d-block">
+              <div class="features-col">
+                <i class="fas fa-reply fa-3x icon-style rounded-circle"></i>
+                <h5 class="fw-bold">Fast Response</h5>
+                <p class="small">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+  <!--home end-->      
+<!--about me start-->
+        <section id="about-me">
+          <div class="section-title">
+            <h3 class="text-center">About Me</h3>
+           <div class="hr-dotted"></div>
+
+          </div>
+
+          <div class="row">
+            <div class="col-lg-5">
+              <div class="basic-description text-center text-md-start">
+                <i class="far fa-user fa-2x icon-style ms-md-5"></i>
+                <h5 class=" fw-bold">Personal Info</h5>
+                <p class="small "><span>Name:</span>  Mohimenul Islam</p>
+                <p class="small "><span>Profession:</span> Web Developer</p>
+                <p class="small "><span>Current Address:</span> Mirsharai,Chittagong</p>
+                <button class="btn btn-primary mt-1">Download CV</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-lg-7"></div>
+            <div class="col-lg-5">
+              <div class="achive-description text-center text-md-start ms-5">
+                <i class="fas fa-trophy icon-style ms-md-1"></i>
+                <h5 class="fw-bold ">Achivements</h5>
+                <p><span>100% Tuition Waiver:</span> Based on excelent academic result in Daffodil Institute of IT.</p>
+                <p><span>Public Bank Scholarship:</span> 40,000tk,For scoring CGPA 3.9 out of 4 in B.Sc.</p>
+                <p><span>Silver Button:</span> From Youtube because of 100,000 subscriber.Current subscriber are more then 208,000.</p>
+              </div>
+            </div>
+          </div>
+           
+<div class="row">
+  <div class="col-lg-5 ps-0">
+    <div class="skill-description text-center text-md-start">
+      <i class="fas fa-briefcase fa-2x icon-style ms-md-5"></i>
+      <h5 class="fw-bolder mt-2">Skills</h5>
+
+      <table class="mx-auto mx-md-0">
+        <tr>
+          <td class="pe-md-4">HTML</td>
+          <td>
+            <span class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </span>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="pe-md-4">CSS</td>
+          <td>
+            <span class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-stroke"></i>
+              <i class="far fa-star"></i>
+              <i class="far fa-star"></i>
+            </span>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="pe-md-4">Bootstrap</td>
+          <td>
+            <span class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-stroke"></i>
+            </span>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="pe-md-4">JavaScript</td>
+          <td>
+            <span class="star">
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <i class="far fa-star"></i>
+              <i class="far fa-star"></i>
+              <i class="far fa-star"></i>
+            </span>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>
+</section>
+<!--about me end-->
+<!--tutorial section start-->
+        <section id="tutorial">
+          <div class="section-title">
+          <h3 class="text-center">Tutorial</h3>
+          <div class="hr-dotted"></div>
+          </div>
+
+          <div class="row text-center mb-3 align-items stretch">
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="card mb-sm-5 m-lg-0 h-100">
+                <img class="card-img-top" src="data:image/png;base64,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" alt="img">
+                <div class="card-body text-center bg-secondary text-white">
+                  <h3 class="card-title fw-bolder">HTML</h3>
+                  <a href="#" class="stretched-link"></a>
+                  <p class="fw-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi eius hic magnam repudiandae rerum sapiente!</p>
+                </div>
+              </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="card mb-sm-5 m-lg-0 h-100">
+                <img class="card-img-top p-5" src="data:image/png;base64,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" alt="img">
+                <div class="card-body text-center bg-secondary text-white">
+                  <h3 class="card-title fw-bolder">CSS</h3>
+                  <a href="#" class="stretched-link"></a>
+                  <p class="fw-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor illo rem quasi eius.</p>
+                </div>
+              </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="card mb-sm-5 m-lg-0 h-100">
+                <img class="card-img-top p-5" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1KLe_yAcgX5y1gxXfOVxvZszlcglOvTJXKdNJ87bie-WAr0TIOh48gkL-Cl76n0E87wQ&usqp=CAU" alt="img">
+                <div class="card-body text-center bg-secondary text-white">
+                  <h3 class="card-title fw-bolder">JavaScript</h3>
+                  <a href="#" class="stretched-link"></a>
+                  <p class="fw-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, impedit. Adipisci officiis alias non quam!</p>
+                </div>
+              </div>
+          </div>
+          </div>
+        </section>
+  <!--tutorial section end-->
+<!--feedback section strat-->
+        <section id="feedback">
+          <div class="section-title">
+          <h3 class="text-center">Feedback</h3>
+          <div class="hr-dotted"></div>
+          </div>
+      <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+       </div>
+          <div class="carousel-inner text-center">
+             <div class="carousel-item active">
+              <h3>Our services</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet inventore illo quisquam dolorem sed voluptatum quo velit sequi dolorum eaque!</p>
+       </div>
+         <div class="carousel-item">
+           <h3>Our Working Performance</h3>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi illo soluta minima error! Possimus, temporibus ea. Error.</p>
+         </div>
+       <div class="carousel-item">
+         <h3>Our creativity</h3>
+         <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsam atque unde harum tempore amet placeat quos fuga temporibus.</p>
+       </div>
+     </div>
+       <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">  
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+         <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+        </section>
+<!--feedback section end-->
+
+<!--contact me start-->
+       <section id="contact-me">
+           <div class="section-title">
+          <h3 class="text-center">Contact Us</h3>
+          <div class="hr-dotted"></div>
+          </div>
+        
+
+          <div class="row">
+            <div class="col-lg-12">
+              <form action="mailto:mohammadmohimen0@gmail.com" method="post" enctype="text/plain" class="was-validated fw-bold">
+                   <div class="mb-3">
+                    <label for="fullname">Fullname</label>
+                    <input type="text" class="form-control form-label" name="fullname" required>
+                    <div class="valid-feedback">Valid</div>
+                    <div class="invalid-feedback" style="color:white;">Enter Fullname before submittng the form</div>
+                   </div>
+
+                  <div class="mb-3">
+                    <label for="email">E-mail</label>
+                    <input type="email" class="form-control form-label" name="email" required>
+                   </div>
+
+                   <div class="mb-3">
+                    <label for="message" >Message</label>
+                        <textarea style="resize: none;" name="message" class="form-control" id="" cols="100" rows="7"></textarea>
+                   </div>
+
+                 <div class="mb-3 text-center">
+                    <input type="submit" class="btn btn-primary"  value="Submit">
+                   <input type="reset" class="btn btn-primary"  value="Reset">
+                  </div>
+              </form>
+            </div>
+          </div>
+       </section>
+<!--contact me end-->
+     </main>
+     <footer>
+        <div class="row">
+          <div class="col-lg-6 text-center text-lg-start mb-3 mb-lg-0">
+            <p class=" mt-1">&copy;Copyright Mohimenul Islam | 2025 </p>
+          </div>
+          <div class="col-lg-6 text-center text-lg-end">
+              <a href="#" class="fw-bold text-decoration-none text-white">Home</a>
+              <a href="#"><i class="fab fa-facebook text-white"></i></a>
+              <a href="#"><i class="fab fa-instagram text-white"></i></a>
+              <a href="#"><i class="fab fa-whatsapp text-white"></i></a>
+              <a href="#"><i class="fab fa-youtube text-white"></i></a>
+              <a href="#"><i class="fab fa-twitter text-white"></i></a>
+              <a href="#"><i class="fab fa-linkedin text-white"></i></a>
+          </div>
+        </div>
+     </footer>
+     </div>
+
+
+
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+ integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+ crossorigin="anonymous"></script>
+
+</body>
+</html>

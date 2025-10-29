@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visionary Agency</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Roboto',sans-serif;
+    background: #ffffff;
+    color: #333;
+}
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header{
+    background: #121212;
+    padding: 25px 0;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 28px;
+}
+.logo span{
+    color: #f39c12;
+}
+.nav-menu{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+.nav-menu li a{
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: 500;
+}
+.showcase{
+    background: linear-gradient(to right,#4e3f05, #f39c12,#4e3f05);
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+.showcase h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.showcase p{
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.btn{
+    background: white;
+    color: #f39c12;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+.offerings{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+}
+.offering{
+    background: #f5edcc;
+    padding: 30px;
+    width: 280px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.offering h3{
+    color: #f39c12;
+    margin-bottom: 10px;
+}
+footer{
+    background: #121212;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Visionary<span>Agency</span></h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Get in Touch</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="showcase">
+           <div class="content">
+            <h2>Bold Ideas,Creative Execution</h2>
+            <p>We blend strategy,design and technology to craft exceptional digital experiences.</p>
+            <a href="#" class="btn">Explore Projects</a>
+           </div>
+    </section>
+
+    <section class="offerings">
+        <div class="offering">
+            <h3>Strategy</h3>
+            <p>From brand goals to launch plans - we think it through with you.</p>
+        </div>
+        <div class="offering">
+            <h3>technology</h3>
+            <p>Web and mobile development using modern frameworks and standards.</p>
+        </div>
+            <div class="offering">
+            <h3>Creative</h3>
+            <p>Visual design and storytelling that reflects your brand's soul.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Visionary Agency. All rights reserved.</p>
+    </footer>
+</body>
+</html>
